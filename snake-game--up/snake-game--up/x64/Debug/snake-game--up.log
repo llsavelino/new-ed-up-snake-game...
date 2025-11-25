@@ -1,0 +1,15 @@
+﻿  test.1.cpp
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(86,15): warning C4244: 'argumento': conversão de 'time_t' para 'unsigned int', possível perda de dados
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(120,25): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2665' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(184,17): warning C4244: '=': conversão de 'double' para 'float', possível perda de dados
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(185,17): warning C4244: '=': conversão de 'double' para 'float', possível perda de dados
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(283,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2554' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(283,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2550' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(283,13): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2557' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(284,12): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2551' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(285,12): warning C4566: caractere representado por nome de caractere universal (UCN) '\u255A' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(285,12): warning C4566: caractere representado por nome de caractere universal (UCN) '\u2550' não pode ser representado na página de código atual (1252)
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(285,12): warning C4566: caractere representado por nome de caractere universal (UCN) '\u255D' não pode ser representado na página de código atual (1252)
+  snake-game--up.vcxproj -> C:\Users\lenilson.asantos1\source\repos\snake-game--up\x64\Debug\snake-game--up.exe
+  'pwsh.exe' não é reconhecido como um comando interno
+  ou externo, um programa operável ou um arquivo em lotes.

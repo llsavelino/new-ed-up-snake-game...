@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "snake-game--up", "snake-game--up.vcxproj", "{E24B0411-9024-4A9B-910A-B81EB9E89210}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Debug|x64.ActiveCfg = Debug|x64
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Debug|x64.Build.0 = Debug|x64
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Debug|x86.ActiveCfg = Debug|Win32
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Debug|x86.Build.0 = Debug|Win32
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Release|x64.ActiveCfg = Release|x64
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Release|x64.Build.0 = Release|x64
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Release|x86.ActiveCfg = Release|Win32
+		{E24B0411-9024-4A9B-910A-B81EB9E89210}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65672665-090D-4178-94CC-717847BEB9AD}
+	EndGlobalSection
+EndGlobal
